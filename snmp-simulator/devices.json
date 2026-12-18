@@ -1,0 +1,93 @@
+{
+  "listenHost": "127.0.0.1",
+  "tickIntervalMs": 1000,
+  "devices": [
+    {
+      "name": "Core Router 01",
+      "port": 10161,
+      "snmpVersion": "v2c",
+      "communities": ["simpublic"],
+      "deviceType": "router",
+      "sysName": "core-router-01",
+      "sysDescr": "Simulated Core Router OS 3.14.2 - SNMP Simulator Build",
+      "sysLocation": "Server Room, Rack A1",
+      "sysObjectID": "1.3.6.1.4.1.99999.1",
+      "bootMinutesAgo": 4320,
+      "cpu": { "basePercent": 35, "jitter": 12 },
+      "memory": { "totalMb": 2048, "baseUsedPercent": 55, "jitter": 6 },
+      "interfaces": [
+        { "ifIndex": 1, "name": "wan0",  "descr": "WAN Uplink",        "mac": "00:1A:2B:3C:4D:01", "speedMbps": 1000, "operStatus": 1, "inMbps": 320, "outMbps": 140 },
+        { "ifIndex": 2, "name": "lan0",  "descr": "LAN Trunk",          "mac": "00:1A:2B:3C:4D:02", "speedMbps": 1000, "operStatus": 1, "inMbps": 610, "outMbps": 480 },
+        { "ifIndex": 3, "name": "dmz0",  "descr": "DMZ Interface",      "mac": "00:1A:2B:3C:4D:03", "speedMbps": 100,  "operStatus": 1, "inMbps": 25,  "outMbps": 40 },
+        { "ifIndex": 4, "name": "mgmt0", "descr": "Management Port",    "mac": "00:1A:2B:3C:4D:04", "speedMbps": 100,  "operStatus": 1, "inMbps": 1,   "outMbps": 2 }
+      ]
+    },
+    {
+      "name": "Access Switch 02",
+      "port": 10261,
+      "snmpVersion": "v2c",
+      "communities": ["simpublic"],
+      "deviceType": "switch",
+      "sysName": "access-switch-02",
+      "sysDescr": "Simulated Access Switch SW-OS 8.1.0 - SNMP Simulator Build",
+      "sysLocation": "Floor 2, Comms Cupboard",
+      "sysObjectID": "1.3.6.1.4.1.99999.2",
+      "bootMinutesAgo": 10080,
+      "cpu": { "basePercent": 12, "jitter": 5 },
+      "memory": { "totalMb": 512, "baseUsedPercent": 40, "jitter": 5 },
+      "interfaces": [
+        { "ifIndex": 1,  "name": "Gi1/0/1",  "descr": "GigabitEthernet1/0/1", "mac": "00:2B:4C:6D:8E:01", "speedMbps": 1000, "operStatus": 1, "inMbps": 80, "outMbps": 90 },
+        { "ifIndex": 2,  "name": "Gi1/0/2",  "descr": "GigabitEthernet1/0/2", "mac": "00:2B:4C:6D:8E:02", "speedMbps": 1000, "operStatus": 1, "inMbps": 45, "outMbps": 30 },
+        { "ifIndex": 3,  "name": "Gi1/0/3",  "descr": "GigabitEthernet1/0/3", "mac": "00:2B:4C:6D:8E:03", "speedMbps": 100,  "operStatus": 2, "inMbps": 0,  "outMbps": 0 },
+        { "ifIndex": 4,  "name": "Gi1/0/4",  "descr": "GigabitEthernet1/0/4", "mac": "00:2B:4C:6D:8E:04", "speedMbps": 100,  "operStatus": 1, "inMbps": 12, "outMbps": 15 }
+      ]
+    },
+    {
+      "name": "Test Lab Router",
+      "port": 10561,
+      "snmpVersion": "v2c",
+      "communities": ["simpublic"],
+      "deviceType": "router",
+      "sysName": "test-lab-router",
+      "sysDescr": "Simulated Lab Router OS 1.0 - SNMP Simulator Build",
+      "sysLocation": "Test Lab, Bench 1",
+      "sysObjectID": "1.3.6.1.4.1.99999.4",
+      "bootMinutesAgo": 60,
+      "cpu": { "basePercent": 70, "jitter": 10 },
+      "memory": { "totalMb": 1024, "baseUsedPercent": 75, "jitter": 5 },
+      "interfaces": [
+        { "ifIndex": 1, "name": "gi0/0", "descr": "Lab Uplink", "mac": "00:5A:6B:7C:8D:01", "speedMbps": 1000, "operStatus": 1, "inMbps": 20, "outMbps": 10 }
+      ]
+    },
+    {
+      "name": "Office Server 03",
+      "port": 10361,
+      "snmpVersion": "v3",
+      "v3User": {
+        "name": "simuser",
+        "authProtocol": "sha",
+        "authKey": "authpass123",
+        "privProtocol": "aes",
+        "privKey": "privpass123"
+      },
+      "deviceType": "server",
+      "sysName": "office-server-03",
+      "sysDescr": "Linux office-server-03 5.15.0-generic #1 SMP - Simulated via SNMP Simulator",
+      "sysLocation": "Server Room, Rack B2",
+      "sysObjectID": "1.3.6.1.4.1.8072.3.2.10",
+      "bootMinutesAgo": 20160,
+      "cpu": { "basePercent": 48, "jitter": 18 },
+      "memory": { "totalMb": 8192, "baseUsedPercent": 62, "jitter": 8 },
+      "interfaces": [
+        { "ifIndex": 1, "name": "lo",    "descr": "Loopback",        "mac": "",                  "speedMbps": 10,   "operStatus": 1, "inMbps": 0.5, "outMbps": 0.5 },
+        { "ifIndex": 2, "name": "eth0",  "descr": "Primary NIC",     "mac": "00:3C:5D:7E:9F:03", "speedMbps": 1000, "operStatus": 1, "inMbps": 55,  "outMbps": 70 }
+      ]
+    }
+  ],
+  "unreachableDevices": [
+    {
+      "name": "Dead Firewall (timeout test)",
+      "port": 10461
+    }
+  ]
+}
