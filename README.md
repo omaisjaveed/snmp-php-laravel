@@ -65,6 +65,45 @@ A production-style **network monitoring dashboard** that polls your routers, swi
 
 ---
 
+## 📸 Screenshots
+
+**Dashboard — live overview, device status history, recent alerts**
+
+<img src="docs/screenshots/dashboard.png" width="900" alt="Dashboard">
+
+**Devices — inventory with live status, interval, monitoring toggles**
+
+<img src="docs/screenshots/devices.png" width="900" alt="Devices">
+
+**Device Details — real CPU/Memory gauges, system info pulled over SNMP**
+
+<img src="docs/screenshots/device-detail.png" width="900" alt="Device detail">
+
+**Monitoring History — CPU/Memory trend chart + poll records**
+
+<img src="docs/screenshots/device-history.png" width="900" alt="Monitoring history">
+
+**Interfaces — per-interface traffic, errors, MAC**
+
+<img src="docs/screenshots/device-interfaces.png" width="900" alt="Interfaces">
+
+**Alerts — severity filters, acknowledge/resolve actions**
+
+<img src="docs/screenshots/alerts.png" width="900" alt="Alerts">
+
+**Add Device — register a real device with Test Connection**
+
+<img src="docs/screenshots/add-device.png" width="900" alt="Add device">
+
+<details>
+<summary>🔐 Login screen</summary>
+
+<img src="docs/screenshots/login.png" width="600" alt="Login">
+
+</details>
+
+---
+
 ## 🚀 Quick Start
 
 ### Requirements
